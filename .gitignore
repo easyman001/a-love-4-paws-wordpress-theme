@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+wp-config.php
+*.sql
+*.sqlite
+*.pem
+*.key
+*.zip
+*.log
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
